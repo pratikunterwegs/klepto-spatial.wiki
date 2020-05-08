@@ -1,6 +1,3 @@
-Reading literature
-------------------
-
 It’s important to know what you’re dealing with, and reading previous
 findings is a good place to begin. Take a week to read the literature.
 
@@ -78,6 +75,9 @@ How to approach the literature list
    1978b), and then local spatial autocorrelation (Sokal, Oden, and
    Thomson 1998a, 1998b). Read (Anselin 1995) to look at a specific
    measure of local spatial autocorrelation called *Moran I local*.
+
+Reference list
+--------------
 
 .. container:: references
    :name: refs
