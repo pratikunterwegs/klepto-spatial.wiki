@@ -79,6 +79,10 @@ How to approach the literature list
 Reference list
 --------------
 
+.. raw:: latex
+
+   \numbering
+
 .. container:: references
    :name: refs
 
