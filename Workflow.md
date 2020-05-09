@@ -1,39 +1,28 @@
 Work should ideally follow this sequence over the next few weeks. Get in touch to discuss changes and so on.
 
+1. Get organised
+    - Set up communication channels
+
 1. Reading literature: Consult the _Literature_ page from the sidebar.
     - Install Zotero
     - Access the online library
     - Go through the papers
 
-## Learning tools
+2. Learning tools
+    - R, RStudio, and RProjects
+    - Python and PyCharm
+    - git and Github
 
-### Organisation
+3. Getting data
+    - Access data from iRODS
 
-1. Slack for communication
-2. Zotero for reference management
+4. Outline methods for your project
+    - Identify which tools you need
+    - Intensive learning session if needed
 
-### R and R projects
+5. Mid-project presentation (8th June)
+    - Convert section (4) into a presentation
 
-### Python scripts
-
-### git and Github
-
-## Getting data
-
-### Accessing data from iRods
-
-
-
-## Writing code
-
-## Mid-project presentation
-
-## Final presentation 
-
-# Tools
-
-## Critical
-
-## Useful
-
-# References
+6. Final presentation and poster
+    - Prepare poster sections text and figures
+    - Prepare presentation
