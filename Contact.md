@@ -1,3 +1,5 @@
+# Contact
+
 ## Who
 
 There are two supervisors, Pratik and Christoph, but this project was born of Pratik's old and failing mind. Contact Pratik for immediate issues with R, Python, git/Github, and/or Peregrine, but get in touch with either/both of us for conceptual issues.
