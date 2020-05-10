@@ -1,4 +1,4 @@
-# Worflow
+# Workflow
 
 Work should ideally follow this sequence over the next few weeks. Get in touch to discuss changes and so on.
 
